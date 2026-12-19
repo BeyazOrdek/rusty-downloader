@@ -9,15 +9,15 @@ use eframe::egui::{self, Align, Color32, CornerRadius, Layout, RichText, Stroke,
 
 use crate::downloader::{self, DownloadPreset, ProgressEvent};
 
-const BG_WINDOW: Color32 = Color32::from_rgb(20, 21, 24);
-const BG_BAR: Color32 = Color32::from_rgb(26, 28, 33);
-const BG_CARD: Color32 = Color32::from_rgb(31, 33, 40);
-const BG_CHIP: Color32 = Color32::from_rgb(44, 47, 56);
-const BORDER_SUBTLE: Color32 = Color32::from_rgb(54, 58, 69);
-const TEXT_PRIMARY: Color32 = Color32::from_rgb(243, 244, 246);
-const TEXT_SECONDARY: Color32 = Color32::from_rgb(165, 171, 184);
-const ACCENT: Color32 = Color32::from_rgb(88, 196, 255);
-const SUCCESS: Color32 = Color32::from_rgb(86, 211, 100);
+const BG_WINDOW: Color32 = Color32::from_rgb(17, 18, 20);
+const BG_BAR: Color32 = Color32::from_rgb(17, 18, 20);
+const BG_CARD: Color32 = Color32::from_rgb(23, 24, 28);
+const BG_CHIP: Color32 = Color32::from_rgb(32, 34, 40);
+const BORDER_SUBTLE: Color32 = Color32::from_rgb(38, 40, 46);
+const TEXT_PRIMARY: Color32 = Color32::from_rgb(236, 238, 242);
+const TEXT_SECONDARY: Color32 = Color32::from_rgb(138, 143, 152);
+const ACCENT: Color32 = Color32::from_rgb(236, 238, 242);
+const SUCCESS: Color32 = Color32::from_rgb(74, 222, 128);
 const DANGER: Color32 = Color32::from_rgb(248, 113, 113);
 const WARNING: Color32 = Color32::from_rgb(251, 191, 36);
 
